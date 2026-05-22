@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1779457744 source:c:\users\ilyap_000\it_2026_lw_3\Задание 4\main.cpp
+	<iostream>
+	<cmath>
+	<cstdlib>
+	<ctime>
+
